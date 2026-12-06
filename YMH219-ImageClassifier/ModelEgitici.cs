@@ -101,22 +101,25 @@ namespace YMH219_ImageClassifier
             // Ön işleme + eğitilen model tek bir model olarak birleşir: tahminde sadece dosya yolu vermek yeterli
             ITransformer model = onIslemeModeli.Append(egitimModeli);
 
-            // 5) Test verisiyle doğruluğu ölç
-            var testGorselleri = _ml.Data.CreateEnumerable<GoruntuGirdisi>(bolme.TestSet, reuseRowObject: false).ToList();
-            int dogru = 0;
-            using (var motor = _ml.Model.CreatePredictionEngine<GoruntuGirdisi, GoruntuCiktisi>(model))
-            {
-                foreach (var t in testGorselleri)
-                {
-                    var tahmin = motor.Predict(new GoruntuGirdisi { GorselYolu = t.GorselYolu, Etiket = string.Empty });
-                    if (tahmin.TahminEdilenEtiket == t.Etiket) dogru++;
-                }
-            }
-
-            // 6) Kaydet
+            // 5) Kaydet. (Önce kaydediyoruz: PredictionEngine kapatılınca modelin TensorFlow oturumu da
+            //    kapanabildiği için test ölçümü kaydedilmiş modelin ayrı bir kopyasıyla yapılır.)
             string klasor = Path.GetDirectoryName(modelYolu);
             if (!string.IsNullOrEmpty(klasor)) Directory.CreateDirectory(klasor);
+            ilerleme?.Report("Model kaydediliyor...");
             _ml.Model.Save(model, tumVeri.Schema, modelYolu);
+
+            // 6) Test verisiyle doğruluğu ölç (modelin hiç görmediği %20'lik kısım)
+            ilerleme?.Report("Test görselleriyle doğruluk ölçülüyor...");
+            var testGorselleri = _ml.Data.CreateEnumerable<GoruntuGirdisi>(bolme.TestSet, reuseRowObject: false).ToList();
+            int dogru = 0;
+            var testML = new MLContext(seed: 1);
+            ITransformer kayitliModel = testML.Model.Load(modelYolu, out _);
+            var motor = testML.Model.CreatePredictionEngine<GoruntuGirdisi, GoruntuCiktisi>(kayitliModel);
+            foreach (var t in testGorselleri)
+            {
+                var tahmin = motor.Predict(new GoruntuGirdisi { GorselYolu = t.GorselYolu, Etiket = string.Empty });
+                if (tahmin.TahminEdilenEtiket == t.Etiket) dogru++;
+            }
             KlasoruSil(egitimKlasoru);
             sure.Stop();
 
