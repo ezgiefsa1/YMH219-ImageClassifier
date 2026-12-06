@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
+using System.Net.Http;
+using System.Threading.Tasks;
 using Microsoft.ML;
 using Microsoft.ML.Vision;
 
@@ -72,7 +74,7 @@ namespace YMH219_ImageClassifier
             IDataView testVerisi = onIslemeModeli.Transform(bolme.TestSet);
 
             // 4) Eğitici: ImageClassificationTrainer (TensorFlow tabanlı transfer learning)
-            Directory.CreateDirectory(_ml.TempFilePath);
+            AgDosyasiniHazirla(ilerleme);
             string egitimKlasoru = Path.Combine(_calismaKlasoru, "Egitim");
             KlasoruSil(egitimKlasoru);   // önceki eğitimin önbelleği yeni veriyle karışmasın
 
@@ -123,6 +125,76 @@ namespace YMH219_ImageClassifier
                 testGorselleri.Count == 0 ? 0 : (double)dogru / testGorselleri.Count, sure.Elapsed);
             ilerleme?.Report(sonuc.ToString());
             return sonuc;
+        }
+
+        /// <summary>
+        /// Önceden eğitilmiş ağ dosyasını (.meta) ML.NET'in aradığı klasöre indirir.
+        /// ML.NET kendisi de indirebiliyor, fakat arka plan iş parçacığından çağrıldığında
+        /// indirme kilidi (Mutex) hata verdiği için dosyayı burada kendimiz indiriyoruz.
+        /// Dosya bir kez indirildikten sonra tekrar indirilmez.
+        /// </summary>
+        private void AgDosyasiniHazirla(IProgress<string> ilerleme)
+        {
+            string dosyaAdi = AgDosyaAdi(Mimari);
+            string klasor = Path.Combine(_ml.TempFilePath, "MLNET");
+            string hedef = Path.Combine(klasor, dosyaAdi);
+            if (File.Exists(hedef) && new FileInfo(hedef).Length > 0)
+                return;
+
+            Directory.CreateDirectory(klasor);
+            string adres = "https://aka.ms/mlnet-resources/meta/" + dosyaAdi;
+            string gecici = hedef + ".indiriliyor";
+            ilerleme?.Report("Ağ dosyası indiriliyor: " + dosyaAdi);
+            try
+            {
+                using (var istemci = new HttpClient { Timeout = TimeSpan.FromMinutes(15) })
+                using (var yanit = istemci.GetAsync(adres, HttpCompletionOption.ResponseHeadersRead).GetAwaiter().GetResult())
+                {
+                    yanit.EnsureSuccessStatusCode();
+                    long? toplam = yanit.Content.Headers.ContentLength;
+                    using (var kaynak = yanit.Content.ReadAsStreamAsync().GetAwaiter().GetResult())
+                    using (var dosya = File.Create(gecici))
+                    {
+                        var tampon = new byte[81920];
+                        long okunan = 0;
+                        int sonYuzde = -1, n;
+                        while ((n = kaynak.Read(tampon, 0, tampon.Length)) > 0)
+                        {
+                            dosya.Write(tampon, 0, n);
+                            okunan += n;
+                            if (toplam > 0)
+                            {
+                                int yuzde = (int)(okunan * 100 / toplam.Value);
+                                if (yuzde / 10 != sonYuzde / 10)
+                                {
+                                    sonYuzde = yuzde;
+                                    ilerleme?.Report($"İndiriliyor: %{yuzde} ({okunan / (1024 * 1024)} / {toplam.Value / (1024 * 1024)} MB)");
+                                }
+                            }
+                        }
+                    }
+                }
+                if (File.Exists(hedef)) File.Delete(hedef);
+                File.Move(gecici, hedef);
+                ilerleme?.Report("Ağ dosyası indirildi.");
+            }
+            catch (Exception ex) when (ex is HttpRequestException || ex is TaskCanceledException || ex is IOException)
+            {
+                try { if (File.Exists(gecici)) File.Delete(gecici); } catch (IOException) { }
+                throw new InvalidOperationException(
+                    "Ağ dosyası indirilemedi. İnternet bağlantınızı kontrol edin.\n" + adres + "\n" + ex.Message, ex);
+            }
+        }
+
+        private static string AgDosyaAdi(ImageClassificationTrainer.Architecture mimari)
+        {
+            switch (mimari)
+            {
+                case ImageClassificationTrainer.Architecture.ResnetV2101: return "resnet_v2_101_299.meta";
+                case ImageClassificationTrainer.Architecture.InceptionV3: return "inception_v3.meta";
+                case ImageClassificationTrainer.Architecture.MobilenetV2: return "mobilenet_v2.meta";
+                default: return "resnet_v2_50_299.meta";
+            }
         }
 
         private static string MetrigiYaziyaCevir(ImageClassificationTrainer.ImageClassificationMetrics m)
