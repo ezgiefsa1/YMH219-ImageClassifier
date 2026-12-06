@@ -1,0 +1,134 @@
+Bu klasördeki görseller TensorFlow "flower_photos" veri setinden alınmıştır.
+Kaynak: https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz
+Lisans: Creative Commons Attribution 2.0 (https://creativecommons.org/licenses/by/2.0/)
+Görseller değiştirilmeden kullanılmıştır. Fotoğrafçılar aşağıda listelenmiştir.
+
+VeriSeti/papatya/100080576_f52e8ee070_n.jpg  <-  CC-BY by mario - https://www.flickr.com/photos/64738468@N00/100080576/
+VeriSeti/papatya/10140303196_b88d3d6cec.jpg  <-  CC-BY by Irene Grassi - https://www.flickr.com/photos/sun_sand_sea/10140303196/
+VeriSeti/papatya/10172379554_b296050f82_n.jpg  <-  CC-BY by Sarah Zucca - https://www.flickr.com/photos/livetocreate_photography/10172379554/
+VeriSeti/papatya/10172567486_2748826a8b.jpg  <-  CC-BY by Sarah Zucca - https://www.flickr.com/photos/livetocreate_photography/10172567486/
+VeriSeti/papatya/10172636503_21bededa75_n.jpg  <-  CC-BY by Sarah Zucca - https://www.flickr.com/photos/livetocreate_photography/10172636503/
+VeriSeti/papatya/102841525_bd6628ae3c.jpg  <-  CC-BY by Randen Pederson - https://www.flickr.com/photos/chefranden/102841525/
+VeriSeti/papatya/1031799732_e7f4008c03.jpg  <-  CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1031799732/
+VeriSeti/papatya/10391248763_1d16681106_n.jpg  <-  CC-BY by Petras Gagilas - https://www.flickr.com/photos/gagilas/10391248763/
+VeriSeti/papatya/10437754174_22ec990b77_m.jpg  <-  CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437754174/
+VeriSeti/papatya/10437770546_8bb6f7bdd3_m.jpg  <-  CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437770546/
+VeriSeti/papatya/10437929963_bc13eebe0c.jpg  <-  CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437929963/
+VeriSeti/papatya/10466290366_cc72e33532.jpg  <-  CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10466290366/
+VeriSeti/papatya/10466558316_a7198b87e2.jpg  <-  CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10466558316/
+VeriSeti/papatya/10555749515_13a12a026e.jpg  <-  CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/10555749515/
+VeriSeti/papatya/10555815624_dc211569b0.jpg  <-  CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/10555815624/
+VeriSeti/papatya/10555826524_423eb8bf71_n.jpg  <-  CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/10555826524/
+VeriSeti/papatya/10559679065_50d2b16f6d.jpg  <-  CC-BY by Susanne Nilsson - https://www.flickr.com/photos/infomastern/10559679065/
+VeriSeti/papatya/105806915_a9c13e2106_n.jpg  <-  CC-BY by Paul Reynolds - https://www.flickr.com/photos/bigtallguy/105806915/
+VeriSeti/papatya/10712722853_5632165b04.jpg  <-  CC-BY by Jan Fidler - https://www.flickr.com/photos/hypotekyfidler/10712722853/
+VeriSeti/papatya/107592979_aaa9cdfe78_m.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/107592979/
+VeriSeti/papatya/10770585085_4742b9dac3_n.jpg  <-  CC-BY by Thangaraj Kumaravel - https://www.flickr.com/photos/kumaravel/10770585085/
+VeriSeti/papatya/10841136265_af473efc60.jpg  <-  CC-BY by Pavlina Jane - https://www.flickr.com/photos/pavlinajane/10841136265/
+VeriSeti/papatya/10993710036_2033222c91.jpg  <-  CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10993710036/
+VeriSeti/papatya/10993818044_4c19b86c82.jpg  <-  CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10993818044/
+VeriSeti/papatya/10994032453_ac7f8d9e2e.jpg  <-  CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10994032453/
+VeriSeti/papatya/11023214096_b5b39fab08.jpg  <-  CC-BY by Andrew Moore - https://www.flickr.com/photos/andryn2006/11023214096/
+VeriSeti/papatya/11023272144_fce94401f2_m.jpg  <-  CC-BY by Andrew Moore - https://www.flickr.com/photos/andryn2006/11023272144/
+VeriSeti/papatya/11023277956_8980d53169_m.jpg  <-  CC-BY by Andrew Moore - https://www.flickr.com/photos/andryn2006/11023277956/
+VeriSeti/papatya/11124324295_503f3a0804.jpg  <-  CC-BY by Martin Cooper - https://www.flickr.com/photos/m-a-r-t-i-n/11124324295/
+VeriSeti/papatya/1140299375_3aa7024466.jpg  <-  CC-BY by Sean McGrath - https://www.flickr.com/photos/mcgraths/1140299375/
+VeriSeti/papatya/11439894966_dca877f0cd.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/11439894966/
+VeriSeti/papatya/1150395827_6f94a5c6e4_n.jpg  <-  CC-BY by Brian Glanz - https://www.flickr.com/photos/brianglanz/1150395827/
+VeriSeti/papatya/11642632_1e7627a2cc.jpg  <-  CC-BY by Nick Coombe - https://www.flickr.com/photos/thearchive/11642632/
+VeriSeti/papatya/11834945233_a53b7a92ac_m.jpg  <-  CC-BY by Randen Pederson - https://www.flickr.com/photos/chefranden/11834945233/
+VeriSeti/papatya/11870378973_2ec1919f12.jpg  <-  CC-BY by Marilena Marchese - https://www.flickr.com/photos/marilenamarchese_photography/11870378973/
+VeriSeti/papatya/11891885265_ccefec7284_n.jpg  <-  CC-BY by Hernán Piñera - https://www.flickr.com/photos/hernanpc/11891885265/
+VeriSeti/papatya/12193032636_b50ae7db35_n.jpg  <-  CC-BY by Kai Lehmann [thank you for 530k views :-D] - https://www.flickr.com/photos/kailehmann/12193032636/
+VeriSeti/papatya/12348343085_d4c396e5b5_m.jpg  <-  CC-BY by Chrismatos ♥90% OFF, sorry - https://www.flickr.com/photos/chrismatos/12348343085/
+VeriSeti/papatya/12585131704_0f64b17059_m.jpg  <-  CC-BY by www.tOrange.biz Valdemar Fishmen - https://www.flickr.com/photos/torange-biz/12585131704/
+VeriSeti/papatya/12601254324_3cb62c254a_m.jpg  <-  CC-BY by Louise McLaren - https://www.flickr.com/photos/louisephotography/12601254324/
+TestGorselleri/papatya_1.jpg  <-  CC-BY by Jon Bragg - https://www.flickr.com/photos/festivefrog/1265350143/
+TestGorselleri/papatya_2.jpg  <-  CC-BY by Lisa Risager - https://www.flickr.com/photos/risager/12701063955/
+TestGorselleri/papatya_3.jpg  <-  CC-BY by dion gillard - https://www.flickr.com/photos/diongillard/1285423653/
+VeriSeti/aycicegi/1008566138_6927679c8a.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/1008566138/
+VeriSeti/aycicegi/1022552002_2b93faf9e7_n.jpg  <-  CC-BY by emerson12 - https://www.flickr.com/photos/emerson12/1022552002/
+VeriSeti/aycicegi/1022552036_67d33d5bd8_n.jpg  <-  CC-BY by emerson12 - https://www.flickr.com/photos/emerson12/1022552036/
+VeriSeti/aycicegi/10386503264_e05387e1f7_m.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386503264/
+VeriSeti/aycicegi/10386522775_4f8c616999_m.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386522775/
+VeriSeti/aycicegi/10386525005_fd0b7d6c55_n.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386525005/
+VeriSeti/aycicegi/10386525695_2c38fea555_n.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386525695/
+VeriSeti/aycicegi/10386540106_1431e73086_m.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386540106/
+VeriSeti/aycicegi/10386540696_0a95ee53a8_n.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386540696/
+VeriSeti/aycicegi/10386702973_e74a34c806_n.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386702973/
+VeriSeti/aycicegi/1043442695_4556c4c13d_n.jpg  <-  CC-BY by matze_ott - https://www.flickr.com/photos/matze_ott/1043442695/
+VeriSeti/aycicegi/1044296388_912143e1d4.jpg  <-  CC-BY by matze_ott - https://www.flickr.com/photos/matze_ott/1044296388/
+VeriSeti/aycicegi/1064662314_c5a7891b9f_m.jpg  <-  CC-BY by Edward Webb - https://www.flickr.com/photos/crazyeddie/1064662314/
+VeriSeti/aycicegi/10862313945_e8ed9202d9_m.jpg  <-  CC-BY by Upupa4me - https://www.flickr.com/photos/meanderingwa/10862313945/
+VeriSeti/aycicegi/11881770944_22b4f2f8f6_n.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/11881770944/
+VeriSeti/aycicegi/1217254584_4b3028b93d.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/1217254584/
+VeriSeti/aycicegi/12282924083_fb80aa17d4_n.jpg  <-  CC-BY by Clyde Robinson - https://www.flickr.com/photos/crobj/12282924083/
+VeriSeti/aycicegi/1240624822_4111dde542.jpg  <-  CC-BY by Rob Young - https://www.flickr.com/photos/rob-young/1240624822/
+VeriSeti/aycicegi/1240625276_fb3bd0c7b1.jpg  <-  CC-BY by Rob Young - https://www.flickr.com/photos/rob-young/1240625276/
+VeriSeti/aycicegi/1240626292_52cd5d7fb1_m.jpg  <-  CC-BY by Rob Young - https://www.flickr.com/photos/rob-young/1240626292/
+VeriSeti/aycicegi/1244774242_25a20d99a9.jpg  <-  CC-BY by ~Pawsitive~Candie_N - https://www.flickr.com/photos/scjn/1244774242/
+VeriSeti/aycicegi/12471290635_1f9e3aae16_n.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471290635/
+VeriSeti/aycicegi/12471441503_d188b5f31a_m.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471441503/
+VeriSeti/aycicegi/12471443383_b71e7a7480_m.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471443383/
+VeriSeti/aycicegi/12471791574_bb1be83df4.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471791574/
+VeriSeti/aycicegi/1267876087_a1b3c63dc9.jpg  <-  CC-BY by Jennifer Murawski - https://www.flickr.com/photos/jmurawski/1267876087/
+VeriSeti/aycicegi/127192624_afa3d9cb84.jpg  <-  CC-BY by cisc1970 - https://www.flickr.com/photos/franciscodaum/127192624/
+VeriSeti/aycicegi/1297092593_e573c0a3d6.jpg  <-  CC-BY by Justin Donnelly - https://www.flickr.com/photos/cochese/1297092593/
+VeriSeti/aycicegi/13095941995_9a66faa713_n.jpg  <-  CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/13095941995/
+VeriSeti/aycicegi/13096076565_72c2c60875_n.jpg  <-  CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/13096076565/
+VeriSeti/aycicegi/13117907313_86c99c6441.jpg  <-  CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/13117907313/
+VeriSeti/aycicegi/1314584013_fe935fdeb1_n.jpg  <-  CC-BY by Randi Hausken - https://www.flickr.com/photos/randihausken/1314584013/
+VeriSeti/aycicegi/13354458753_7b586f7c95_n.jpg  <-  CC-BY by themostinept - https://www.flickr.com/photos/46123010@N04/13354458753/
+VeriSeti/aycicegi/13648603305_1268eda8b7_n.jpg  <-  CC-BY by Lola Audu - https://www.flickr.com/photos/auduhomes/13648603305/
+VeriSeti/aycicegi/1379256773_bb2eb0d95b_n.jpg  <-  CC-BY by Dan Brady - https://www.flickr.com/photos/djbrady/1379256773/
+VeriSeti/aycicegi/13959937305_2f5c532886_n.jpg  <-  CC-BY by photobeppus - https://www.flickr.com/photos/photobeppus/13959937305/
+VeriSeti/aycicegi/14121915990_4b76718077_m.jpg  <-  CC-BY by Janice Marie Foote - https://www.flickr.com/photos/jmf1007/14121915990/
+VeriSeti/aycicegi/14144522269_bc20029375_m.jpg  <-  CC-BY by A_Peach - https://www.flickr.com/photos/a_peach/14144522269/
+VeriSeti/aycicegi/1419608016_707b887337_n.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/1419608016/
+VeriSeti/aycicegi/14244273988_a7484f18b7_m.jpg  <-  CC-BY by Robert Nunnally - https://www.flickr.com/photos/46183897@N00/14244273988/
+TestGorselleri/aycicegi_1.jpg  <-  CC-BY by Robert Nunnally - https://www.flickr.com/photos/46183897@N00/14244410747/
+TestGorselleri/aycicegi_2.jpg  <-  CC-BY by Craig ONeal - https://www.flickr.com/photos/craigoneal/14266917699/
+TestGorselleri/aycicegi_3.jpg  <-  CC-BY by David Wilson - https://www.flickr.com/photos/davidwilson1949/14348961225/
+VeriSeti/gul/10090824183_d02c613f10_m.jpg  <-  CC-BY by Von Fumetti - https://www.flickr.com/photos/104286287@N06/10090824183/
+VeriSeti/gul/102501987_3cdb8e5394_n.jpg  <-  CC-BY by Elaine with Grey Cats - https://www.flickr.com/photos/elainegreycats/102501987/
+VeriSeti/gul/10503217854_e66a804309.jpg  <-  CC-BY by Sonny Abesamis - https://www.flickr.com/photos/enerva/10503217854/
+VeriSeti/gul/10894627425_ec76bbc757_n.jpg  <-  CC-BY by Wonderlane - https://www.flickr.com/photos/wonderlane/10894627425/
+VeriSeti/gul/110472418_87b6a3aa98_m.jpg  <-  CC-BY by Aart van Bezooyen - https://www.flickr.com/photos/materialboy/110472418/
+VeriSeti/gul/11102341464_508d558dfc_n.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/11102341464/
+VeriSeti/gul/11233672494_d8bf0a3dbf_n.jpg  <-  CC-BY by Mike  Sinko - https://www.flickr.com/photos/mikesinko/11233672494/
+VeriSeti/gul/11694025703_9a906fedc1_n.jpg  <-  CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/11694025703/
+VeriSeti/gul/118974357_0faa23cce9_n.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/118974357/
+VeriSeti/gul/11944957684_2cc806276e.jpg  <-  CC-BY by Virginia McMillan - https://www.flickr.com/photos/27614859@N04/11944957684/
+VeriSeti/gul/12045735155_42547ce4e9_n.jpg  <-  CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/12045735155/
+VeriSeti/gul/12165480946_c4a3fe182d_n.jpg  <-  CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/12165480946/
+VeriSeti/gul/12202373204_34fb07205b.jpg  <-  CC-BY by Soumyadeep Paul - https://www.flickr.com/photos/soumya_p/12202373204/
+VeriSeti/gul/12238827553_cf427bfd51_n.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/12238827553/
+VeriSeti/gul/12240165555_98625b1e88_n.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12240165555/
+VeriSeti/gul/12240303_80d87f77a3_n.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/12240303/
+VeriSeti/gul/12240577184_b0de0e53ea_n.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12240577184/
+VeriSeti/gul/12243068283_ee4c2683e2_n.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/12243068283/
+VeriSeti/gul/12243069253_e512464095_n.jpg  <-  CC-BY by liz west - https://www.flickr.com/photos/calliope/12243069253/
+VeriSeti/gul/123128873_546b8b7355_n.jpg  <-  CC-BY by Lall - https://www.flickr.com/photos/50034763@N00/123128873/
+VeriSeti/gul/12323085443_8ac0cdb713_n.jpg  <-  CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/12323085443/
+VeriSeti/gul/12338444334_72fcc2fc58_m.jpg  <-  CC-BY by Jan Fidler - https://www.flickr.com/photos/hypotekyfidler/12338444334/
+VeriSeti/gul/12395698413_c0388278f7.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12395698413/
+VeriSeti/gul/12406229175_82e2ac649c_n.jpg  <-  CC-BY by Taryn Nefdt - https://www.flickr.com/photos/taryn_nefdt/12406229175/
+VeriSeti/gul/12406418663_af20dc225f_n.jpg  <-  CC-BY by Taryn Nefdt - https://www.flickr.com/photos/taryn_nefdt/12406418663/
+VeriSeti/gul/12407768513_3440238148_n.jpg  <-  CC-BY by Taryn Nefdt - https://www.flickr.com/photos/taryn_nefdt/12407768513/
+VeriSeti/gul/12434194695_a7c4e73c6b_n.jpg  <-  CC-BY by Renaud Camus - https://www.flickr.com/photos/renaud-camus/12434194695/
+VeriSeti/gul/12450781274_eb78723921.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12450781274/
+VeriSeti/gul/12562723334_a2e0a9e3c8_n.jpg  <-  CC-BY by Winniepix - https://www.flickr.com/photos/winnie_pix/12562723334/
+VeriSeti/gul/12572786553_634868f7f2_n.jpg  <-  CC-BY by maf04 - https://www.flickr.com/photos/maf04/12572786553/
+VeriSeti/gul/13231224664_4af5293a37.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/13231224664/
+VeriSeti/gul/13235124703_a7e1266e44.jpg  <-  CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/13235124703/
+VeriSeti/gul/13264214185_d6aa79b3bd.jpg  <-  CC-BY by Patrik Nygren - https://www.flickr.com/photos/lattefarsan/13264214185/
+VeriSeti/gul/13279526615_a3b0059bec.jpg  <-  CC-BY by Mark Engelbrecht - https://www.flickr.com/photos/menegue/13279526615/
+VeriSeti/gul/13342823005_16d3df58df_n.jpg  <-  CC-BY by Mark Engelbrecht - https://www.flickr.com/photos/menegue/13342823005/
+VeriSeti/gul/1392579828_ab5a139052.jpg  <-  CC-BY by Sharon Mollerus - https://www.flickr.com/photos/clairity/1392579828/
+VeriSeti/gul/13929462317_96342a9a44.jpg  <-  CC-BY by maf04 - https://www.flickr.com/photos/maf04/13929462317/
+VeriSeti/gul/13979889721_42a59ca9fa_m.jpg  <-  CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/13979889721/
+VeriSeti/gul/14001990976_bd2da42dbc.jpg  <-  CC-BY by Jean L. - https://www.flickr.com/photos/yourcastlesdecor/14001990976/
+VeriSeti/gul/14019883858_e5d2a0ec10_n.jpg  <-  CC-BY by marie romantica - https://www.flickr.com/photos/marie_paule/14019883858/
+TestGorselleri/gul_1.jpg  <-  CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1402130395/
+TestGorselleri/gul_2.jpg  <-  CC-BY by maf04 - https://www.flickr.com/photos/maf04/14107161906/
+TestGorselleri/gul_3.jpg  <-  CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/14145188939/
