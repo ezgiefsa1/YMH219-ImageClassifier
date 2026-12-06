@@ -1,0 +1,31 @@
+# Visual Studio / .NET derleme klasörleri
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Kullanıcıya özel dosyalar
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Eğitilen model ve eğitim önbelleği (büyük dosyalar, her bilgisayarda yeniden üretilir)
+*.zip
+Calisma/
+*.meta
+*.pb
+
+# Uygulamanın kaydettiği tahmin sonuçları
+tahmin_sonuclari*.csv
+
+# Diğer
+*.log
+*.cache
