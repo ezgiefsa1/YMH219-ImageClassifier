@@ -24,6 +24,31 @@ namespace YMH219_ImageClassifier
         public MainForm()
         {
             InitializeComponent();
+            KeyPreview = true;
+            KeyDown += MainForm_KeyDown;
+        }
+
+        /// <summary>F12: pencerenin ekran görüntüsünü PNG olarak kaydeder (README için).</summary>
+        private void MainForm_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode != Keys.F12) return;
+            e.Handled = true;
+            try
+            {
+                string klasor = Path.Combine(_uygulamaKlasoru, "EkranGoruntuleri");
+                Directory.CreateDirectory(klasor);
+                string dosya = Path.Combine(klasor, $"ekran_{DateTime.Now:yyyyMMdd_HHmmss}.png");
+                using (var bmp = new Bitmap(Width, Height))
+                {
+                    DrawToBitmap(bmp, new Rectangle(0, 0, Width, Height));
+                    bmp.Save(dosya, System.Drawing.Imaging.ImageFormat.Png);
+                }
+                LogYaz("Ekran görüntüsü kaydedildi: " + dosya);
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException || ex is System.Runtime.InteropServices.ExternalException)
+            {
+                HataGoster("Ekran görüntüsü kaydedilemedi", ex.Message);
+            }
         }
 
         // ------------------------------------------------------------------
